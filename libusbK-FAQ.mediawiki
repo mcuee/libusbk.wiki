@@ -39,4 +39,4 @@ When you send an e-mail to the list, it must come from the e-mail address you su
 Yes (as long as the underlying OS supports USB 3.0 too). Windows XP, Vista and Windows 7 need vendor driver to support USB 3.0. Windows 8/10 and later have native USB 3.0 support.
 
 ----
-<center>[[CC_BY-SA.png|link=http://creativecommons.org/licenses/by-sa/3.0/]]</center>
+<center>[license: [link=http://creativecommons.org/licenses/by-sa/3.0/]]</center>
