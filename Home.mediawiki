@@ -8,7 +8,7 @@ libusbK is a complete driver/library solution for vendor class usb device interf
 libusbK encompasses a 100% WinUSB compatible api/funtion set. All WinUSB power/pipe polices are fully supported by the libusbK driver. In Addition, libusbK has full support for isochronous endpoints and an extensive set of additional modules to simplify development.
 
 ==Attention==
-libusbK is not an end-user component. IE. If your googling for a usb driver because windows can't seem to find one, this is not the solution.
+libusbK is not an end-user component, i.e., If your googling for a usb driver because windows can't seem to find one, this is not the solution.
 
 ==Licensing==
 LibusbK is dual license under GPL and modified BSD. For redistribution purposes, libusbK can be licensed under either agreement. See the license folder which accompanies each libusbK package for license details. Bindings for other languages
