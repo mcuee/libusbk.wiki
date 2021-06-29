@@ -161,5 +161,87 @@ Getting descriptors..
 !End Configuration
 ```
 
+Another example for a device with isoc loopback.
+```
 
+C:\libusbK-dev-kit> .\kBench.exe list intf=1
+device-count=1
+1. Dual Benchmark Device (USB\VID_04D8&PID_FA2E\LUSBW2) [libusbK]
+Select device (1-1) :1
+
+opened Dual Benchmark Device (USB\VID_04D8&PID_FA2E\LUSBW2)..
+Loop Test Information
+        Driver          : libusbK
+        Vid / Pid       : 04D8h / FA2Eh
+        DevicePath      : \\?\usb#vid_04d8&pid_fa2e#lusbw2#{00408134-c1fc-c7f4-3c84-6390e2cc1bfc}
+        Device Speed    : Low/Full
+        Interface #     : 01h
+        Alt Interface # : 00h
+        Num Endpoints   : 2
+        Priority        : 0
+        Read Size       : 4096
+        Write Size      : 4096
+        Buffer Count    : 2
+        Display Refresh : 1000 (ms)
+        Transfer Timeout: 5000 (ms)
+        Retry Count     : 0
+        Verify Data     : Off
+
+Isochronous Read (Ep82h) max packet size: 64
+Isochronous Write (Ep02h) max packet size: 64
+
+While the test is running:
+Press 'Q' to quit
+Press 'T' for test details
+Press 'I' for status information
+Press 'R' to reset averages
+
+Press 'Q' to exit, any other key to begin..
+Avg. Bytes/s: 64167.10 Transfers: 12 Bytes/s: 64167.10
+Avg. Bytes/s: 63821.93 Transfers: 28 Bytes/s: 63565.47
+Avg. Bytes/s: 64068.25 Transfers: 44 Bytes/s: 64503.94
+Avg. Bytes/s: 63915.37 Transfers: 59 Bytes/s: 63471.07
+Avg. Bytes/s: 64040.03 Transfers: 75 Bytes/s: 64503.94
+Avg. Bytes/s: 63956.07 Transfers: 91 Bytes/s: 63565.47
+Avg. Bytes/s: 64037.41 Transfers: 107 Bytes/s: 64503.94
+Avg. Bytes/s: 63959.04 Transfers: 122 Bytes/s: 63405.57
+Avg. Bytes/s: 64029.00 Transfers: 138 Bytes/s: 64567.49
+Avg. Bytes/s: 63980.53 Transfers: 154 Bytes/s: 63565.47
+Avg. Bytes/s: 64029.43 Transfers: 170 Bytes/s: 64503.94
+Avg. Bytes/s: 63978.39 Transfers: 185 Bytes/s: 63405.57
+Avg. Bytes/s: 64024.89 Transfers: 201 Bytes/s: 64567.49
+Avg. Bytes/s: 63986.18 Transfers: 217 Bytes/s: 63503.88
+stopped Ep82h thread.   ExitCode=0
+stopped Ep02h thread.   ExitCode=0
+Loop Test Information
+        Driver          : libusbK
+        Vid / Pid       : 04D8h / FA2Eh
+        DevicePath      : \\?\usb#vid_04d8&pid_fa2e#lusbw2#{00408134-c1fc-c7f4-3c84-6390e2cc1bfc}
+        Device Speed    : Low/Full
+        Interface #     : 01h
+        Alt Interface # : 00h
+        Num Endpoints   : 2
+        Priority        : 0
+        Read Size       : 4096
+        Write Size      : 4096
+        Buffer Count    : 2
+        Display Refresh : 1000 (ms)
+        Transfer Timeout: 5000 (ms)
+        Retry Count     : 0
+        Verify Data     : Off
+
+Isochronous Read (Ep82h) max packet size: 64
+        Total Bytes     : 888832
+        Total Transfers : 217
+        Avg. Bytes/sec  : 63986.18
+        Elapsed Time    : 13.89 seconds
+
+Isochronous Write (Ep02h) max packet size: 64
+        Total Bytes     : 888832
+        Total Transfers : 217
+        Avg. Bytes/sec  : 63986.18
+        Elapsed Time    : 13.89 seconds
+
+Press any key to exit..
+```
 
