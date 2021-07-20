@@ -24,6 +24,7 @@ The main libusbK library is written in standard C, but official bindings for the
 == How to build libusbk ==
 
 Recommended tools: VS2019 or later
+
 WDK 7.1 (7600.16385.1), https://www.microsoft.com/en-us/download/details.aspx?id=11800
 
 Where is DOSCMD?
