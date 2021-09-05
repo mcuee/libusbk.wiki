@@ -31,7 +31,8 @@ Where is DOSCMD?
 https://github.com/mcuee/libusbk/issues/23
 
 == How to using libusbk library with MinGW GCC ==
-You can link to libusbk.dll with MinGW GCC> Recommended toolchain to build the examples is [https://jmeubank.github.io/tdm-gcc/ tdm64-gcc].
+You can link to libusbk.dll with MinGW GCC.
+Recommended toolchain to build the examples is [https://jmeubank.github.io/tdm-gcc/ tdm64-gcc].
 
 ==Examples running log==
 
