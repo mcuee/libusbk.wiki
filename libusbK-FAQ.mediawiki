@@ -37,3 +37,8 @@ When you send an e-mail to the list, it must come from the e-mail address you su
 
 === Does libusbk support USB 3.0? ===
 Yes (as long as the underlying OS supports USB 3.0 too). Windows XP, Vista and Windows 7 need vendor driver to support USB 3.0. Windows 8/10 and later have native USB 3.0 support.
+
+=== Driver package failed signature validation when McAfee Endpoint Security is installed ==
+
+Try to disable that and complaint to McAfee. Or use Windows Defender instead.
+Ref: https://github.com/pbatard/libwdi/issues/226
