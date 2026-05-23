@@ -22,12 +22,19 @@ The main libusbK library is written in standard C, but official bindings for the
 * BOO (https://boo-language.github.io/)
 
 == How to build libusbk ==
+1) Master branch -- only support Windows 10/11 x64/arm64 for libusbK.sys driver build and x86/x64/arm64 for libusbK library and examples build.
+Recommended tools: VS2022 or later, supported version WDK or EWDK.
 
-Recommended tools: VS2019 or later
+https://learn.microsoft.com/en-us/windows-hardware/drivers/other-wdk-downloads
+<img width="1852" height="455" alt="Screenshot 2026-05-23 184132" src="https://github.com/user-attachments/assets/ef7d5f9b-a485-4166-87cd-7614bb0b63d6" />
 
+Unsupported version may work but they are not recommended.
+https://learn.microsoft.com/en-us/windows-hardware/drivers/legacy-wdk-downloads
+
+2) v3.1 branch -- support x86/x64 Windows XP/Vista/8/8.1/10/11 build for libusbK.sys driver, libusbK.dll libary and examples.
 WDK 7.1 (7600.16385.1), https://www.microsoft.com/en-us/download/details.aspx?id=11800
 
-Where is DOSCMD?
+3) Where is DOSCMD?
 https://github.com/mcuee/libusbk/issues/23
 
 == How to using libusbk library with MinGW GCC ==
